@@ -20,7 +20,7 @@ and free of stock "recalculating" wording.
 
 ## How it works
 
-`main.ts` writes that single line to `/output/entry.txt` (UTF-8, 60 characters,
+`main.ts` writes that single line to `/output/entry.txt` (UTF-8, 52 characters,
 inside the 1–200 character gate). Run it with Node 22.18+:
 
 ```sh
